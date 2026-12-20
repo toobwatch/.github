@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="banner-light.png">
-    <img alt="TOOB" src="banner-dark.png" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="toob-banner-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="toob-banner-light.png">
+    <img alt="TOOB" src="toob-banner-dark.png" width="100%">
   </picture>
 </p>
 
