@@ -21,6 +21,7 @@
 - **Chapters and comments.** Jump around a video and read what others say.
 - **Learns your audio language.** Prefers the original track and switches to a dub only when you keep choosing it.
 - **Multiple languages.** The interface speaks yours.
+- **Source available.** The full code will be readable on GitHub with the first release.
 
 ### Platforms
 
