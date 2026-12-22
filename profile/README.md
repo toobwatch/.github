@@ -7,6 +7,7 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/toobwatch/toob/releases/latest"><b>Download</b></a> &nbsp;·&nbsp;
   <a href="https://toob.watch">Website</a> &nbsp;·&nbsp;
   <a href="https://ko-fi.com/toobwatch">Support on Ko-fi</a> &nbsp;·&nbsp;
   <a href="mailto:hello@toob.watch">hello@toob.watch</a>
@@ -16,24 +17,23 @@
 
 - **No ads.** Videos start and keep playing, nothing in between.
 - **SponsorBlock built in.** Skip sponsor segments automatically.
-- **Made for the remote.** Every screen is designed for a D-pad, not a mouse.
-- **A smooth, Cinema-style interface.** Big artwork, calm motion, instant focus.
+- **Made for the remote.** The TV app is designed for a D-pad, the phone app for touch.
+- **A smooth, cinema-style interface.** Big artwork, calm motion, instant focus.
 - **Chapters and comments.** Jump around a video and read what others say.
 - **Learns your audio language.** Prefers the original track and switches to a dub only when you keep choosing it.
-- **Multiple languages.** The interface speaks yours.
-- **Source available.** The full code will be readable on GitHub with the first release.
-
-### Platforms
-
-| Platform | Status |
-| :-- | :-- |
-| Fire TV, Android TV, Google TV | In testing |
-| Android phone and tablet | Coming soon |
-| iPhone and iPad | Coming soon |
+- **49 languages.** The interface speaks yours.
+- **Source available.** The full code is readable in [toobwatch/toob](https://github.com/toobwatch/toob).
 
 ### Get TOOB
 
-Everything starts at **[toob.watch](https://toob.watch)**. Releases are coming soon and will appear in this organization.
+| Device | How |
+| :-- | :-- |
+| Fire TV | Open the Downloader app and enter **3222978** |
+| Android TV, Google TV | APK from the [latest release](https://github.com/toobwatch/toob/releases/latest) |
+| Android phone and tablet | APK from the [latest release](https://github.com/toobwatch/toob/releases/latest) |
+| iPhone and iPad | Add `source.toob.watch` in AppDB, AltStore or SideStore |
+
+Step by step: [toob.watch/install](https://toob.watch/install)
 
 ### Support
 
